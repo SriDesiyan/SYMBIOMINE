@@ -711,7 +711,7 @@ When a candidate successfully completes an assessment:
 
 ---
 
-## Verification & Implementation Matrix
+## Verification & Implementation Matrix   
 
 | Component | Sub-System | Verification Status |
 | :--- | :--- | :--- |
